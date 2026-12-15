@@ -397,9 +397,10 @@
   text-transform: uppercase;
 }
 
-/* Visitor map (MapMyVisitors) at the bottom of the homepage */
+/* Visitor map (MapMyVisitors) at the bottom of the homepage: fills the text
+   column under its own heading so its edges line up with the content above */
 
 .visitor-map {
-  max-width: 300px;
-  margin-top: 2em;
+  width: 100%;
+  margin-bottom: 1em;
 }
