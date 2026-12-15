@@ -5,6 +5,7 @@ author_profile: true
 ---
 
 ## Teaching Assistant
+* ECS 189G Deep Learning, Winter 2025
 * ECS 189G Deep Learning, Winter 2024
 * ECS 189G Deep Learning, Winter 2023
 * ECS 189G Deep Learning, Winter 2022
