@@ -258,20 +258,3 @@
     }
   }
 }
-
-/*
-   Visitor map (MapMyVisitors), shown under the sidebar links
-   ========================================================================== */
-
-.author__visitor-map {
-  display: none;
-  margin-top: 1.5em;
-
-  @media screen and (min-width: $sidebar-screen-min-width) {
-    display: block;
-  }
-
-  h4 {
-    margin: 0 0 0.5em;
-  }
-}
