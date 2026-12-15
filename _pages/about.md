@@ -25,6 +25,7 @@ My research focuses on multimodal language understanding and agentic AI, includi
   * Agentic Planning
 
 ## News
+* [**2026-11**] Two new preprints from my work at Capital One on document understanding: _FiReIQ: Field-Level Confidence Estimation with Reasoning and Image Quality in Document Extraction_ [[arXiv](https://arxiv.org/abs/2611.18865)] and _LMEG-Doc: Layout-Grounded Multi-View Evidence Graphs for Multimodal Long-Document Retrieval_ [[arXiv](https://arxiv.org/abs/2611.18901)].
 * [**2026-06**] Our paper, _AIGVE-MACS: Unified Multi-Aspect Commenting and Scoring Model for AI-Generated Video Evaluation_, appeared at the CVPR 2026 Workshops. [[arXiv](https://arxiv.org/abs/2507.01255)]
 * [**2026-04**] I joined [Capital One](https://www.capitalone.com/tech/ai/) AI Foundations as an Applied Researcher, working on foundation models for enterprise document understanding.
 * [**2026-03**] 🎓 I graduated from UC Davis with a Ph.D. in Computer Science! Huge thanks to my advisor [Prof. Jiawei Zhang](http://jiaweizhang.net) and everyone who supported me along the way.
