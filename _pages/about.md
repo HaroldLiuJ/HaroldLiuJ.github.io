@@ -30,3 +30,5 @@ My research focuses on multimodal language understanding and agentic AI, includi
 * [**2026-03**] 🎓 I graduated from UC Davis with a Ph.D. in Computer Science! Huge thanks to my advisor [Prof. Jiawei Zhang](http://jiaweizhang.net) and everyone who supported me along the way.
 * [**2026-03**] Our toolkit, _AIGVE-Tool: AI-Generated Video Evaluation Toolkit with Multifaceted Benchmark_, was presented at VISAPP 2026. [[arXiv](https://arxiv.org/abs/2503.14064)]
 * [**2025-10**] Wrapped up my second internship at AWS Bedrock, where I built a parameter-free learning agentic framework that teaches vision-language models to use complex tools for image reasoning.
+
+{% include visitor-map.html %}

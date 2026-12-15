@@ -80,8 +80,7 @@ breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-visitor_map_id           : "N01nkbARnWOrVHKRXrA4zEYTdCWd4VrAdg45-sn_Pg4" # MapMyVisitors token (the d=... value from your mapmyvisitors.com embed code); shows a visitor map in the footer of every page
-visitor_counter          : true # visitor-count badge in the footer, used only while visitor_map_id is empty
+visitor_map_id           : "N01nkbARnWOrVHKRXrA4zEYTdCWd4VrAdg45-sn_Pg4" # MapMyVisitors token (the d=... value from your mapmyvisitors.com embed code); shows a visitor map at the bottom of the homepage
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"

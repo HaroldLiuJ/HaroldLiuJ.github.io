@@ -1,0 +1,24 @@
+<script>
+  /* The sidebar is fixed on wide screens, so at the bottom of a page the footer
+     would slide over its last links (e.g. LinkedIn). Shift the sidebar up just
+     enough to stay clear of the footer. Block comments only: the compress
+     layout may join lines, which would break line comments. */
+  (function () {
+    var sidebar = document.querySelector(".sidebar");
+    var footer = document.querySelector(".page__footer");
+    if (!sidebar || !footer) return;
+    function place() {
+      sidebar.style.transform = "";
+      if (getComputedStyle(sidebar).position !== "fixed") return;
+      var last = sidebar.lastElementChild;
+      var footerTop = footer.getBoundingClientRect().top;
+      if (!last || footerTop >= window.innerHeight) return;
+      var gap = footerTop - last.getBoundingClientRect().bottom - 16;
+      if (gap < 0) sidebar.style.transform = "translateY(" + gap + "px)";
+    }
+    window.addEventListener("scroll", place, { passive: true });
+    window.addEventListener("resize", place);
+    window.addEventListener("load", place);
+    place();
+  })();
+</script>
