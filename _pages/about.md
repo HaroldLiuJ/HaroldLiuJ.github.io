@@ -33,6 +33,3 @@ My research focuses on multimodal language understanding and agentic AI, includi
 * [**2026-01**] New preprint: _Are Video Generation Models Geographically Fair? An Attraction-Centric Evaluation of Global Visual Knowledge_ [[arXiv](https://arxiv.org/abs/2601.18698)].
 * [**2025-10**] Wrapped up my second internship at AWS Bedrock, where I built a parameter-free learning agentic framework that teaches vision-language models to use complex tools for image reasoning.
 
-## Visitors
-
-{% include visitor-map.html %}

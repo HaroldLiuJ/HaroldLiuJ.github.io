@@ -90,3 +90,14 @@
     }
   }
 }
+
+/* Small visitor map (MapMyVisitors) under the Sitemap link, homepage only.
+   The fixed height is reserved up front so the sticky-footer script measures
+   the footer at its final height before the map image arrives. */
+
+.page__footer .visitor-map {
+  width: 200px;
+  height: 140px;
+  margin: 0.75em 0 1em;
+  overflow: hidden;
+}
